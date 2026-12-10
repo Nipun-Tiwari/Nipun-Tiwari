@@ -134,7 +134,7 @@
         <a href="https://ai-code-whisperer.vercel.app/">
           <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-D9BED1?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
         </a>
-        <a href="https://github.com/Nipun-Tiwari/AI-CodeWhisperer">
+        <a href="https://github.com/Nipun-Tiwari/AI-Code-Whisperer">
           <img src="https://img.shields.io/badge/GitHub-Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=D9BED1" alt="Source Code" />
         </a>
       </p>
